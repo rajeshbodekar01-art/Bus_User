@@ -1,6 +1,6 @@
 import { FaBus, FaClock, FaRupeeSign, FaChair, FaSnowflake } from 'react-icons/fa';
 
-const API_BASE = 'http://localhost:5000';
+const API_BASE = 'https://bus-db.onrender.com';
 
 const BusCard = ({ route, onSelect }) => {
     const formatTime = (time) => {

@@ -7,7 +7,7 @@ import {
 } from 'react-icons/fa';
 import api from '../utils/api';
 
-const API_BASE = 'http://localhost:5000';
+const API_BASE = 'https://bus-db.onrender.com';
 
 // ── Bus Routes Modal ─────────────────────────────────────────────────────────
 const BusRoutesModal = ({ bus, onClose, onSelectRoute }) => {
