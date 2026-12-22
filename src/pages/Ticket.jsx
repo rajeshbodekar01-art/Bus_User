@@ -319,7 +319,7 @@ const Ticket = () => {
                             <p className="text-xs font-bold uppercase tracking-widest">Important Information</p>
                         </div>
                         <p className="text-sm text-gray-400 mb-2">Please carry a valid photo ID along with this e-ticket during your journey.</p>
-                        <p className="text-[10px] text-gray-500 font-medium">For assistance, contact our support at support@busbooking.com or +91 98765 43210</p>
+                        <p className="text-[10px] text-gray-500 font-medium">For assistance, contact our support at support@busbooking.com or +91 9833955318</p>
                     </div>
                 </div>
 
